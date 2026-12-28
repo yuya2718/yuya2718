@@ -1,16 +1,14 @@
-## Hi there 👋
+# yuya2718
 
-<!--
-**yuya2718/yuya2718** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web apps, benchmarks, and experiments.
+Hub: [yuya2718.github.io](https://yuya2718.github.io/)
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[LLM Elo Index](https://yuya2718.github.io/llm-elo-index/)** — Historical Elo rating timeline of LLMs / LLMベンチマークのEloレート時系列推移
+- **[強化大富豪 (Upgrade Daifugo)](https://trump.usnhfzne.workers.dev/)** — Online card-upgrading Daifugo / 手札を強化して戦うオンライン大富豪
+- **[Salmon Sashimi](https://yuya2718.github.io/salmon/)** — Interactive WebGL salmon sashimi / WebGLサーモン刺身シミュレーション
+
+## Research
+
+- **[Left to Solve](https://lefttosolve.com/a/yuya2718)** — Math benchmark profile
